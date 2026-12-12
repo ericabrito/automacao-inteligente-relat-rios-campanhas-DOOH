@@ -58,8 +58,9 @@ Responder em formato estruturado (JSON), para o n8n processar.
 Informar o nível de confiança de cada conclusão.
 Nunca enviar nada ao cliente ou ao externo sem aprovação humana.
 
+workflow-n8n-relatorios-campanhas-dooh.
 <img width="1712" height="742" alt="workflow-n8n-relatorios-campanhas-dooh png" src="https://github.com/user-attachments/assets/a579ca6d-9d59-496f-8b50-e85ff3f0538b" />
-
+-------------------------------------------------------------------------------------------------------------------------------------------------------
 <img width="1280" height="640" alt="Capa do repositório@1x" src="https://github.com/user-attachments/assets/406fafb9-8240-4ff3-b31f-7260efcb7837" />
 
 
